@@ -237,6 +237,6 @@ This dataset was generated for the [AIMIP Phase 1 intercomparison](https://githu
 
 ## License
 
-This dataset is licensed under [CC BY-4.0](LICENSE-DATASET). It is intended for research and educational use in accordance with [Ai2's Responsible Use Guidelines](https://allenai.org/responsible-use).
+This dataset is licensed under [CC BY-4.0](LICENSE). It is intended for research and educational use in accordance with [Ai2's Responsible Use Guidelines](https://allenai.org/responsible-use).
 
 This dataset consists entirely of weather and climate model output derived from the ERA5 reanalysis dataset. It contains no private, personal, or otherwise sensitive data.

@@ -208,3 +208,11 @@ level; archive the finished tree in one `gcloud storage rsync -r` pass instead.
 
 Confirm 48 files per member before evaluating -- `postprocess.py` exiting 0 does not mean the
 output is complete.
+
+## Dataset documentation
+
+[`dataset/`](dataset/) holds the documentation published with the model output: the dataset card
+(`DATASET_CARD.md`), the dataset license (`LICENSE`, CC BY 4.0; the code in this repository is
+under the root `LICENSE`) and a short license notice (`README.txt`). The three files are uploaded
+unchanged, under the same names, to the `Ai2/` folder of the AIMIP archive at DKRZ
+(`s3://ai-mip/Ai2/`, endpoint `https://s3.dkrz.cloud`).
